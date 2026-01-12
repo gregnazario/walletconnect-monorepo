@@ -191,6 +191,43 @@ await provider.disconnect();
 | `connect` | Emitted when connected |
 | `disconnect` | Emitted when disconnected |
 
+## Testing
+
+### Unit Tests
+
+Unit tests don't require network connectivity and can be run without any configuration:
+
+```bash
+npm test
+```
+
+### Integration & E2E Tests
+
+Integration and E2E tests require a valid WalletConnect project ID. Get one at [WalletConnect Cloud](https://cloud.walletconnect.com).
+
+```bash
+TEST_PROJECT_ID=your-project-id npm test
+```
+
+### Test Structure
+
+- `test/unit.spec.ts` - Unit tests (40 tests)
+  - Constants validation
+  - Provider initialization
+  - Property checks
+  - Event emitter functionality
+  - Error handling
+
+- `test/integration.spec.ts` - Integration & E2E tests (requires network)
+  - Session management
+  - Account & network methods
+  - Transaction signing
+  - Message signing
+  - Session persistence
+  - Chain configuration
+  - Event emission
+  - Disconnect flow
+
 ## License
 
 Apache-2.0
