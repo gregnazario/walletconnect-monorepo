@@ -230,4 +230,12 @@ export const TVF_METHODS = {
   cosmos_signDirect: {
     key: "",
   },
+
+  // aptos
+  aptos_signTransaction: {
+    key: "signature",
+  },
+  aptos_signAndSubmitTransaction: {
+    key: "hash",
+  },
 };

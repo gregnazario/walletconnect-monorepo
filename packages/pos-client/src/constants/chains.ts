@@ -22,4 +22,11 @@ export const DEFAULT_NAMESPACES: UtilsTypes.SupportedNamespaces = [
     methods: ["tron_signTransaction"],
     name: "tron",
   },
+  {
+    assetNamespaces: ["coin", "slip44"],
+    capabilities: null,
+    events: [],
+    methods: ["aptos_signAndSubmitTransaction"],
+    name: "aptos",
+  },
 ] as const;

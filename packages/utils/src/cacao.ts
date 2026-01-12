@@ -6,6 +6,7 @@ const NAMESPACE_DISPLAY_NAMES = {
   eip155: "Ethereum",
   solana: "Solana",
   bip122: "Bitcoin",
+  aptos: "Aptos",
 };
 
 const getNamespaceNameFromNamespace = (namespace?: string) => {

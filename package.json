@@ -25,6 +25,7 @@
     "providers/universal-provider",
     "providers/signer-connection",
     "providers/ethereum-provider",
+    "providers/aptos-provider",
     "packages/pos-client"
   ],
   "scripts": {
